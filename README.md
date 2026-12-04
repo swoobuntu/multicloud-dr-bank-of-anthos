@@ -1,4 +1,4 @@
-# Bank of Anthos 멀티클라우드 재해복구(DR) — AWS 주 사이트 · GCP 대기 사이트
+# AWS 기반 재해복구(DR) 아키텍처 — 보조 CSP(GCP) 대기 사이트
 
 > KDT 베스핀글로벌 멀티클라우드 엔지니어 부트캠프 4기 · 최종 프로젝트
 > 2026.08.31 – 2026.10.02 (5주) · 팀 프로젝트 · **담당 파트: Database(DR) · Observability · Governance**
